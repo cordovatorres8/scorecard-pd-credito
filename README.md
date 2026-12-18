@@ -87,13 +87,19 @@ La tasa de default es de alrededor de **14%**.
 
 **WoE (Weight of Evidence).** Para cada tramo de una variable mide qué tanto se inclina hacia buenos o malos:
 
-$$WoE = \ln\left(\frac{\%\ buenos}{\%\ malos}\right)$$
+```math
+WoE = \ln\left(\frac{\text{Dist. buenos}}{\text{Dist. malos}}\right)
+```
+
+Donde *Dist. buenos* es la proporción del total de buenos que cae en ese tramo (y lo mismo para malos).
 
 WoE positivo = tramo más seguro; negativo = tramo más riesgoso.
 
 **IV (Information Value).** Resume el poder predictivo de toda la variable:
 
-$$IV = \sum (\%\ buenos - \%\ malos) \times WoE$$
+```math
+IV = \sum_{\text{tramos}} \left(\text{Dist. buenos} - \text{Dist. malos}\right) \times WoE
+```
 
 | IV | Poder |
 |---|---|
