@@ -1,0 +1,8 @@
+variable,iv,fuerza
+edad,0.1384,media
+ratio_deuda_ingreso,0.116,media
+antiguedad_laboral,0.0903,débil
+num_atrasos_12m,0.0886,débil
+uso_linea_pct,0.0659,débil
+ingreso_mensual,0.0388,débil
+tipo_vivienda,0.0379,débil
