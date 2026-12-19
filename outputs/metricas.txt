@@ -1,0 +1,6 @@
+AUC entrenamiento: 0.7116
+AUC prueba: 0.6815
+Gini prueba: 0.3630
+KS prueba: 0.2652
+Tasa de default (prueba): 0.1400
+PD promedio estimada (prueba): 0.1393
